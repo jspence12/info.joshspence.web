@@ -41,4 +41,5 @@ then
 fi
 
 echo "Deployment Successful"
+read -p "Press enter to continue"
 exit 0

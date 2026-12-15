@@ -41,7 +41,7 @@ export default function Page() {
         className="h-screen flex flex-col"
         aria-hidden={showModal}
       >
-        <Hero title="Josh Spence" subtitle="Software Engineer" />
+        <Hero title="Josh Spence" subtitle="Manager, Software Engineer" />
         <div
           className={`flex flex-row justify-center ${
             showModal ? "overflow-hidden" : "md:overflow-hidden"

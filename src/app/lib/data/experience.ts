@@ -1,12 +1,51 @@
 import Job from "../models/job";
 export const workExperience: Job[] = [
   {
+    title: "Team Lead, Software Engineering",
+    company: "AllVue Systems",
+    url: "https://www.allvuesystems.com/",
+    startYear: 2026,
+    responsibilites: [
+      "Manage, coach, and mentor a new team of 5 mostly-junior direct report software engineers, developing them into an effective engineering team",
+      "Act as team tech lead, providing engineering direction and final code review approval",
+      "Collaborate and manage expectations of client, product, architectural, and senior engineering leadership to effectively deliver on features and escalations.",
+      "Encourage responsible and effective adoption of AI development tools"
+    ],
+    technologies: [
+      ".Net Core",
+      "JavaScript",
+      "T-SQL",
+      "AWS",
+      "Cursor"
+    ],
+  },
+  {
+    title: "Software Engineer III",
+    company: "AllVue Systems",
+    url: "https://www.allvuesystems.com/",
+    startYear: 2024,
+    endYear: 2026,
+    responsibilites: [
+      "Delivered business-critical document processing integration on accelerated timeline",
+      "Collaborated with other teams to design and deliver change data capture integration with complex reporting platform",
+      "Mentor junior and mid-level developers through complex engineering tasks"
+    ],
+    technologies: [
+      ".Net Core",
+      "JavaScript",
+      "T-SQL",
+      "AWS",
+      "Cursor"
+    ],
+  },
+  {
     title: "Senior Software Engineer",
     company: "LPL Financial",
     url: "https://www.lpl.com/",
     startYear: 2023,
+    endYear: 2024,
     responsibilites: [
-      "Develop enterprise trading tools using .Net Core microservices hosted on AWS",
+      "Developed enterprise trading tools using .Net Core microservices hosted on AWS",
       "Architechted team’s implementation strategy for Elasticache and ElasticSearch",
       "Optimized performance-sensitive MongoDb integration, freeing up resources from complex proposed alternatives",
     ],

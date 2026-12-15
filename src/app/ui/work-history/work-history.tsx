@@ -28,10 +28,10 @@ export default function WorkHistory({ jobs }: WorkHistoryProps) {
         <WorkHistoryItem
           job={job}
           key={job.company + job.title}
-          isInFocus={focusRow == job.company}
+          isInFocus={focusRow == job.company + job.title}
           isAnyInFocus={focusRow !== ""}
           onFocus={() => {
-            onFocus(job.company);
+            onFocus(job.company + job.title);
           }}
           onBlur={onBlur}
         />

@@ -6,8 +6,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Josh Spence: Software Engineer",
-  description: "Software Engineer",
+  title: "Josh Spence: Software Engineering Manager",
+  description: "Software Engineering Manager",
 };
 
 export default function RootLayout({
